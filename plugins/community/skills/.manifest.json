@@ -19,18 +19,18 @@
     "grilling": {
       "source": "mattpocock/skills",
       "path": "skills/productivity/grilling",
-      "updated": "2026-10-30T06:38:36Z",
+      "updated": "2026-12-07T09:14:53Z",
       "added": "2026-07-24T05:19:13Z",
-      "ref": "a496f5513d4a4cf889bc48e189e579f4b0bdf6aa",
-      "tree": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9"
+      "ref": "3744ea927a04433bce380acf70dcb4e7aa18c217",
+      "tree": "cc8ff87b358cf0330007c7538574bc274154869a"
     },
     "domain-modeling": {
       "source": "mattpocock/skills",
       "path": "skills/engineering/domain-modeling",
-      "updated": "2026-12-01T16:51:23Z",
+      "updated": "2026-12-07T09:14:54Z",
       "added": "2026-07-24T05:21:16Z",
-      "ref": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "tree": "e6ad07cda2c7debcb9cdcf796d6101898b4eb158"
+      "ref": "3744ea927a04433bce380acf70dcb4e7aa18c217",
+      "tree": "6e2e1a485c9806f700102f7da1a5b0fa8a851dda"
     },
     "draw-io": {
       "source": "softaworks/agent-toolkit",
