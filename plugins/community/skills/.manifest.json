@@ -19,10 +19,10 @@
     "grilling": {
       "source": "mattpocock/skills",
       "path": "skills/productivity/grilling",
-      "updated": "2026-12-07T09:14:53Z",
+      "updated": "2026-12-10T14:56:28Z",
       "added": "2026-07-24T05:19:13Z",
-      "ref": "3744ea927a04433bce380acf70dcb4e7aa18c217",
-      "tree": "cc8ff87b358cf0330007c7538574bc274154869a"
+      "ref": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "tree": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb"
     },
     "domain-modeling": {
       "source": "mattpocock/skills",
@@ -43,9 +43,9 @@
     "fds-build": {
       "source": "lifesg/react-design-system",
       "path": "skills/fds-build",
-      "ref": "6f067a22fadc7b4133bc33f460d6bb061e2e6693",
-      "tree": "a04e7134f5c39119eee9f8143ff57af532be72b5",
-      "updated": "2026-11-17T08:40:58Z",
+      "ref": "fce1f878a9d26432fef60a1ff39aaf1419077bc4",
+      "tree": "19c7b086308b2b356550d091ff7a2307fd56e112",
+      "updated": "2026-12-10T14:56:30Z",
       "added": "2026-10-20T02:09:46Z"
     }
   }
